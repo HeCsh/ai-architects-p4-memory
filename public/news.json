@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-11-29T17:56:03.355Z",
+  "updatedAt": "2026-11-30T00:23:36.103Z",
   "articles": [
+    {
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "published": "2026-11-29T20:17:39.000Z",
+      "snippet": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency's Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company's Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
       "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
@@ -87,14 +95,6 @@
       "link": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/",
       "published": "2026-11-25T16:47:29.000Z",
       "snippet": "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency continued even when they came home from the office. “I remember a poignant dialogue we had after the space shuttle Challenger disaster,” […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Eye of the Sahara",
-      "link": "https://www.nasa.gov/image-article/eye-of-the-sahara/",
-      "published": "2026-11-25T16:21:04.000Z",
-      "snippet": "The Richat Structure, also known as the \"Eye of the Sahara,\" is seen from the International Space Station as it orbited above on Nov. 14, 2026. It is an eroded geological dome about 100 million years old created by igneous activity and uplift in the nation of Mauritania. In this type of geologic structure, rocks […]",
       "summary": null,
       "source": "Space"
     }
