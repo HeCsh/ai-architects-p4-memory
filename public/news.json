@@ -1,7 +1,31 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-04T04:27:22.882Z",
+  "updatedAt": "2026-12-04T14:57:36.120Z",
   "articles": [
+    {
+      "title": "Scorpion hairs inspired a device that detects breathing problems",
+      "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+      "published": "2026-12-04T11:30:00.000Z",
+      "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "published": "2026-12-04T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Major Storm Soaks Southern California",
+      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "published": "2026-12-04T05:01:00.000Z",
+      "snippet": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
       "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
@@ -71,30 +95,6 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
       "published": "2026-12-03T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon's […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "America’s First Homestead Claim",
-      "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-      "published": "2026-12-03T05:01:00.000Z",
-      "snippet": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-      "published": "2026-12-02T20:22:56.000Z",
-      "snippet": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. The evening began with remarks from […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Approach Above Africa",
-      "link": "https://www.nasa.gov/image-article/approach-above-africa/",
-      "published": "2026-12-02T18:18:09.000Z",
-      "snippet": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria's Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
       "summary": null,
       "source": "Space"
     }
