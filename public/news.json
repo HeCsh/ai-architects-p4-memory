@@ -1,7 +1,31 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-04T14:57:36.120Z",
+  "updatedAt": "2026-12-04T22:33:12.789Z",
   "articles": [
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "published": "2026-12-04T17:19:39.000Z",
+      "snippet": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "published": "2026-12-04T15:22:27.000Z",
+      "snippet": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "published": "2026-12-04T15:01:22.000Z",
+      "snippet": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Scorpion hairs inspired a device that detects breathing problems",
       "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
@@ -73,30 +97,6 @@
       "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
       "summary": null,
       "source": "Science"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-      "published": "2026-12-03T07:56:43.000Z",
-      "snippet": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-      "published": "2026-12-03T07:12:31.000Z",
-      "snippet": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-      "published": "2026-12-03T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon's […]",
-      "summary": null,
-      "source": "Space"
     }
   ]
 }
