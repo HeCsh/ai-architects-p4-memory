@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-04T22:33:12.789Z",
+  "updatedAt": "2026-12-05T07:56:50.811Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "published": "2026-12-05T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER's First Day […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "published": "2026-12-05T00:20:06.000Z",
+      "snippet": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Artemis III Crew Inspects Orion",
       "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
@@ -81,22 +97,6 @@
       "snippet": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
       "summary": null,
       "source": "Space"
-    },
-    {
-      "title": "Astronaut Installs IROSA",
-      "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-      "published": "2026-12-03T15:40:36.000Z",
-      "snippet": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab's available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "KABOOM! How to study the science of explosions",
-      "link": "https://www.snexplores.org/article/explosion-science",
-      "published": "2026-12-03T11:30:00.000Z",
-      "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
-      "summary": null,
-      "source": "Science"
     }
   ]
 }
