@@ -1,7 +1,39 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-07T00:19:43.461Z",
+  "updatedAt": "2026-12-07T13:40:43.002Z",
   "articles": [
+    {
+      "title": "AI players team up and defeat Minecraft’s Ender Dragon",
+      "link": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
+      "published": "2026-12-07T11:30:00.000Z",
+      "snippet": "The AI t played for more than 27 hours, dying 605 times. Researchers watched the bots’ collaboration to understand how they might solve real-world problems.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "Scientists Say: Buoyancy",
+      "link": "https://www.snexplores.org/article/scientists-say-buoyancy-definition-pronunciation",
+      "published": "2026-12-07T11:30:00.000Z",
+      "snippet": "Push a beach ball underwater and release it to see this upward force in motion.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "published": "2026-12-07T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "A Greener Anatahan",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "published": "2026-12-07T05:00:00.000Z",
+      "snippet": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
@@ -63,38 +95,6 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
       "published": "2026-12-04T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Major Storm Soaks Southern California",
-      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "published": "2026-12-04T05:01:00.000Z",
-      "snippet": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "published": "2026-12-03T21:14:28.000Z",
-      "snippet": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "published": "2026-12-03T19:27:00.000Z",
-      "snippet": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "published": "2026-12-03T18:00:00.000Z",
-      "snippet": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
       "summary": null,
       "source": "Space"
     }
