@@ -1,7 +1,55 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-08T04:27:00.987Z",
+  "updatedAt": "2026-12-08T18:39:37.677Z",
   "articles": [
+    {
+      "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
+      "link": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+      "published": "2026-12-08T17:39:48.000Z",
+      "snippet": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the ultraviolet radiation and fierce stellar winds from the large […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "link": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "published": "2026-12-08T16:58:13.000Z",
+      "snippet": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity’s team recently came across shiny […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
+      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
+      "published": "2026-12-08T11:30:00.000Z",
+      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "Let’s learn about fireworks chemistry",
+      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
+      "published": "2026-12-08T11:30:00.000Z",
+      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "published": "2026-12-08T08:16:43.000Z",
+      "snippet": "APODScienceAPODAPOD: 2026 December 8 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex from Roman Space Telescope Explanation: How do stars...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Flooding Along the Saint Johns River",
+      "link": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+      "published": "2026-12-08T05:00:00.000Z",
+      "snippet": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA's Roman Space Telescope First Images Revealed",
       "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
@@ -49,54 +97,6 @@
       "snippet": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
       "summary": null,
       "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-      "published": "2026-12-07T20:31:28.000Z",
-      "snippet": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-      "published": "2026-12-07T20:31:11.000Z",
-      "snippet": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-      "published": "2026-12-07T20:30:27.000Z",
-      "snippet": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Satellites in the Thermosphere",
-      "link": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-      "published": "2026-12-07T17:00:00.000Z",
-      "snippet": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "AI players team up and defeat Minecraft’s Ender Dragon",
-      "link": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
-      "published": "2026-12-07T11:30:00.000Z",
-      "snippet": "The AI t played for more than 27 hours, dying 605 times. Researchers watched the bots’ collaboration to understand how they might solve real-world problems.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "Scientists Say: Buoyancy",
-      "link": "https://www.snexplores.org/article/scientists-say-buoyancy-definition-pronunciation",
-      "published": "2026-12-07T11:30:00.000Z",
-      "snippet": "Push a beach ball underwater and release it to see this upward force in motion.",
-      "summary": null,
-      "source": "Science"
     }
   ]
 }
