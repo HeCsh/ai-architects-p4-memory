@@ -1,7 +1,87 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-07T13:40:43.002Z",
+  "updatedAt": "2026-12-08T04:27:00.987Z",
   "articles": [
+    {
+      "title": "NASA's Roman Space Telescope First Images Revealed",
+      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "published": "2026-12-07T23:12:16.000Z",
+      "snippet": "NASA administrator Jared Isaacman presents one of the first images from NASA's Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "published": "2026-12-07T20:37:09.000Z",
+      "snippet": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "published": "2026-12-07T20:36:30.000Z",
+      "snippet": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "published": "2026-12-07T20:36:13.000Z",
+      "snippet": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "published": "2026-12-07T20:34:40.000Z",
+      "snippet": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "published": "2026-12-07T20:32:40.000Z",
+      "snippet": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "published": "2026-12-07T20:31:28.000Z",
+      "snippet": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "published": "2026-12-07T20:31:11.000Z",
+      "snippet": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+      "published": "2026-12-07T20:30:27.000Z",
+      "snippet": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Satellites in the Thermosphere",
+      "link": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+      "published": "2026-12-07T17:00:00.000Z",
+      "snippet": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "AI players team up and defeat Minecraft’s Ender Dragon",
       "link": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
@@ -17,86 +97,6 @@
       "snippet": "Push a beach ball underwater and release it to see this upward force in motion.",
       "summary": null,
       "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 7 – Deep Andromeda",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-      "published": "2026-12-07T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "A Greener Anatahan",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-      "published": "2026-12-07T05:00:00.000Z",
-      "snippet": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-      "published": "2026-12-06T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "published": "2026-12-05T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER's First Day […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "published": "2026-12-05T00:20:06.000Z",
-      "snippet": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Artemis III Crew Inspects Orion",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "published": "2026-12-04T17:19:39.000Z",
-      "snippet": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "published": "2026-12-04T15:22:27.000Z",
-      "snippet": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "published": "2026-12-04T15:01:22.000Z",
-      "snippet": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Scorpion hairs inspired a device that detects breathing problems",
-      "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
-      "published": "2026-12-04T11:30:00.000Z",
-      "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "published": "2026-12-04T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
-      "summary": null,
-      "source": "Space"
     }
   ]
 }
