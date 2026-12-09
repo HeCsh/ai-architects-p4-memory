@@ -1,7 +1,87 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-08T18:39:37.677Z",
+  "updatedAt": "2026-12-09T05:52:53.609Z",
   "articles": [
+    {
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "published": "2026-12-09T02:03:37.000Z",
+      "snippet": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "published": "2026-12-08T22:09:10.000Z",
+      "snippet": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "December 2026 Satellite Puzzler",
+      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "published": "2026-12-08T22:08:54.000Z",
+      "snippet": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "published": "2026-12-08T21:00:31.000Z",
+      "snippet": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "published": "2026-12-08T18:04:11.000Z",
+      "snippet": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "published": "2026-12-08T18:00:51.000Z",
+      "snippet": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "published": "2026-12-08T17:50:34.000Z",
+      "snippet": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "published": "2026-12-08T17:49:50.000Z",
+      "snippet": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+      "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+      "published": "2026-12-08T17:49:08.000Z",
+      "snippet": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+      "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+      "published": "2026-12-08T17:48:26.000Z",
+      "snippet": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
       "link": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
@@ -15,86 +95,6 @@
       "link": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
       "published": "2026-12-08T16:58:13.000Z",
       "snippet": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record before the new year. Along the way, Curiosity’s team recently came across shiny […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
-      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "Let’s learn about fireworks chemistry",
-      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-      "published": "2026-12-08T08:16:43.000Z",
-      "snippet": "APODScienceAPODAPOD: 2026 December 8 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex from Roman Space Telescope Explanation: How do stars...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Flooding Along the Saint Johns River",
-      "link": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-      "published": "2026-12-08T05:00:00.000Z",
-      "snippet": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA's Roman Space Telescope First Images Revealed",
-      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-      "published": "2026-12-07T23:12:16.000Z",
-      "snippet": "NASA administrator Jared Isaacman presents one of the first images from NASA's Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "published": "2026-12-07T20:37:09.000Z",
-      "snippet": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "published": "2026-12-07T20:36:30.000Z",
-      "snippet": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "published": "2026-12-07T20:36:13.000Z",
-      "snippet": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-      "published": "2026-12-07T20:34:40.000Z",
-      "snippet": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-      "published": "2026-12-07T20:32:40.000Z",
-      "snippet": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
       "summary": null,
       "source": "Space"
     }
