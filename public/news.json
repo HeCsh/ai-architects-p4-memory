@@ -1,100 +1,100 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-11T05:55:55.141Z",
+  "updatedAt": "2026-12-11T23:39:33.287Z",
   "articles": [
+    {
+      "title": "Historical Wind Tunnel Gallery",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "published": "2026-12-11T19:22:28.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Basic Object Motion",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "published": "2026-12-11T17:05:34.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Motion of Free Falling Object",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "published": "2026-12-11T17:04:57.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Free Fall without Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "published": "2026-12-11T17:04:40.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Falling Object with Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "published": "2026-12-11T17:04:24.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Aircraft Motion - Newton's first law",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "published": "2026-12-11T17:03:30.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton's First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Aircraft Translations",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "published": "2026-12-11T17:03:11.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Airplane Parts and Function",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "published": "2026-12-11T17:02:03.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Fuselage",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "published": "2026-12-11T17:01:46.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Winglets",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+      "published": "2026-12-11T17:01:11.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift....",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "A choir of ancient insects filled Jurassic rainforests with song",
+      "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+      "published": "2026-12-11T11:30:00.000Z",
+      "snippet": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
+      "summary": null,
+      "source": "Science"
+    },
     {
       "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
       "published": "2026-12-11T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Galaxies in the […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Twin Cyclones, Opposite Spin",
-      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-      "published": "2026-12-11T05:00:00.000Z",
-      "snippet": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-      "published": "2026-12-10T22:55:00.000Z",
-      "snippet": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "published": "2026-12-10T16:30:00.000Z",
-      "snippet": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-      "published": "2026-12-10T16:12:40.000Z",
-      "snippet": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy's role in supporting NASA's Moon Base […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-      "published": "2026-12-10T14:40:16.000Z",
-      "snippet": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "How one writer explored what brain rot does to us",
-      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "Is the Southwest’s megadrought here to stay?",
-      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-      "published": "2026-12-10T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "A Wet Turnaround for the Four Corners",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-      "published": "2026-12-10T05:01:00.000Z",
-      "snippet": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-      "published": "2026-12-09T23:16:19.000Z",
-      "snippet": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "published": "2026-12-09T21:58:09.000Z",
-      "snippet": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
       "summary": null,
       "source": "Space"
     }
