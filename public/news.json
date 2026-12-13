@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-13T05:59:00.378Z",
+  "updatedAt": "2026-12-13T21:49:34.419Z",
   "articles": [
+    {
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "published": "2026-12-13T16:59:26.000Z",
+      "snippet": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "published": "2026-12-13T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 12 – Phaethon’s Brood",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
@@ -81,22 +97,6 @@
       "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
       "summary": null,
       "source": "Space"
-    },
-    {
-      "title": "Winglets",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-      "published": "2026-12-11T17:01:11.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of drag, called induced drag, or drag due to lift....",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "A choir of ancient insects filled Jurassic rainforests with song",
-      "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
-      "published": "2026-12-11T11:30:00.000Z",
-      "snippet": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
-      "summary": null,
-      "source": "Science"
     }
   ]
 }
