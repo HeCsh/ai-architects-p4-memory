@@ -1,7 +1,39 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-13T21:49:34.419Z",
+  "updatedAt": "2026-12-14T14:21:21.365Z",
   "articles": [
+    {
+      "title": "Scientists Say: Habitat",
+      "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
+      "published": "2026-12-14T11:30:00.000Z",
+      "snippet": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "A true blue rose finally exists",
+      "link": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
+      "published": "2026-12-14T11:30:00.000Z",
+      "snippet": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "published": "2026-12-14T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Record Heat in California’s Coastal Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "published": "2026-12-14T05:01:00.000Z",
+      "snippet": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
       "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
@@ -63,38 +95,6 @@
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
       "published": "2026-12-11T17:04:24.000Z",
       "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Aircraft Motion - Newton's first law",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "published": "2026-12-11T17:03:30.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton's First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Aircraft Translations",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "published": "2026-12-11T17:03:11.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In general, the motion of an object […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Airplane Parts and Function",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-      "published": "2026-12-11T17:02:03.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Fuselage",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-      "published": "2026-12-11T17:01:46.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage The fuselage, or body […]",
       "summary": null,
       "source": "Space"
     }
