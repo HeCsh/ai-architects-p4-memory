@@ -1,7 +1,63 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-14T14:21:21.365Z",
+  "updatedAt": "2026-12-15T12:02:40.370Z",
   "articles": [
+    {
+      "title": "A newfound compound may fight a deadly brain-eating amoeba",
+      "link": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
+      "published": "2026-12-15T11:30:00.000Z",
+      "snippet": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "This teen measured potentially harmful chemicals in menstrual pads",
+      "link": "https://www.snexplores.org/article/phthalates-chemicals-menstrual-pads",
+      "published": "2026-12-15T11:30:00.000Z",
+      "snippet": "Drugstore brand pads contain more hormone-disrupting phthalates than organic pads, her experiment showed.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "published": "2026-12-15T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Many Shades of Lake Magadi",
+      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "published": "2026-12-15T05:01:00.000Z",
+      "snippet": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "published": "2026-12-14T21:57:22.000Z",
+      "snippet": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "published": "2026-12-14T19:08:48.000Z",
+      "snippet": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Data to Discovery Challenge",
+      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "published": "2026-12-14T14:44:48.000Z",
+      "snippet": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Scientists Say: Habitat",
       "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
@@ -39,62 +95,6 @@
       "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
       "published": "2026-12-13T16:59:26.000Z",
       "snippet": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "published": "2026-12-13T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "published": "2026-12-12T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon's Brood Explanation: […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Historical Wind Tunnel Gallery",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "published": "2026-12-11T19:22:28.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Basic Object Motion",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "published": "2026-12-11T17:05:34.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general, the motion of any object involves […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Motion of Free Falling Object",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "published": "2026-12-11T17:04:57.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Free Fall without Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "published": "2026-12-11T17:04:40.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g: \\[\\LARGE W=m\\cdot g\\ \\] Free Falling the value of g...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Falling Object with Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
-      "published": "2026-12-11T17:04:24.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the...",
       "summary": null,
       "source": "Space"
     }
