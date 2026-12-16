@@ -1,7 +1,47 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-15T12:02:40.370Z",
+  "updatedAt": "2026-12-16T05:58:57.147Z",
   "articles": [
+    {
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+      "published": "2026-12-16T00:30:35.000Z",
+      "snippet": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "published": "2026-12-15T18:21:41.000Z",
+      "snippet": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module's forward port for upcoming spacecraft operations. […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Great Egret at NASA Kennedy",
+      "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "published": "2026-12-15T16:32:13.000Z",
+      "snippet": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "published": "2026-12-15T14:49:30.000Z",
+      "snippet": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "link": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "published": "2026-12-15T13:25:33.000Z",
+      "snippet": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "A newfound compound may fight a deadly brain-eating amoeba",
       "link": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
@@ -55,46 +95,6 @@
       "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
       "published": "2026-12-14T14:44:48.000Z",
       "snippet": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Scientists Say: Habitat",
-      "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
-      "published": "2026-12-14T11:30:00.000Z",
-      "snippet": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "A true blue rose finally exists",
-      "link": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
-      "published": "2026-12-14T11:30:00.000Z",
-      "snippet": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-      "published": "2026-12-14T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Record Heat in California’s Coastal Waters",
-      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "published": "2026-12-14T05:01:00.000Z",
-      "snippet": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "published": "2026-12-13T16:59:26.000Z",
-      "snippet": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]",
       "summary": null,
       "source": "Space"
     }
