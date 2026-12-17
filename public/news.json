@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-17T00:14:31.410Z",
+  "updatedAt": "2026-12-17T06:06:53.020Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "published": "2026-12-17T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Terra’s Parting Shot",
+      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "published": "2026-12-17T05:00:00.000Z",
+      "snippet": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
       "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
@@ -79,22 +95,6 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
       "published": "2026-12-16T05:01:00.000Z",
       "snippet": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-      "published": "2026-12-16T00:30:35.000Z",
-      "snippet": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-      "published": "2026-12-15T18:21:41.000Z",
-      "snippet": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module's forward port for upcoming spacecraft operations. […]",
       "summary": null,
       "source": "Space"
     }
