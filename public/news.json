@@ -1,7 +1,31 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-18T00:42:12.611Z",
+  "updatedAt": "2026-12-18T09:45:26.682Z",
   "articles": [
+    {
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "published": "2026-12-18T06:12:30.000Z",
+      "snippet": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "published": "2026-12-18T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "A Gold View of the Blue Planet",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "published": "2026-12-18T05:01:00.000Z",
+      "snippet": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
       "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
@@ -71,30 +95,6 @@
       "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
       "published": "2026-12-16T23:03:19.000Z",
       "snippet": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "published": "2026-12-16T21:08:26.000Z",
-      "snippet": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "published": "2026-12-16T18:53:01.000Z",
-      "snippet": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "published": "2026-12-16T16:45:01.000Z",
-      "snippet": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
       "summary": null,
       "source": "Space"
     }
