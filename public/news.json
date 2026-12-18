@@ -1,100 +1,100 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-18T09:45:26.682Z",
+  "updatedAt": "2026-12-18T17:44:21.505Z",
   "articles": [
+    {
+      "title": "Space Station Festivities",
+      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "published": "2026-12-18T17:10:13.000Z",
+      "snippet": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station's Unity module on Dec. 14, 2026. Image credit: NASA",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "EIC: Earth Science Technology Office",
+      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "published": "2026-12-18T16:00:00.000Z",
+      "snippet": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "published": "2026-12-18T15:42:24.000Z",
+      "snippet": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "published": "2026-12-18T15:27:54.000Z",
+      "snippet": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "published": "2026-12-18T15:26:35.000Z",
+      "snippet": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "published": "2026-12-18T15:23:15.000Z",
+      "snippet": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+      "published": "2026-12-18T15:22:51.000Z",
+      "snippet": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn's icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus' jets and candidate instruments for doing so; studied the feasibility of designing […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "published": "2026-12-18T15:22:33.000Z",
+      "snippet": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex,...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+      "published": "2026-12-18T15:22:12.000Z",
+      "snippet": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+      "published": "2026-12-18T15:21:17.000Z",
+      "snippet": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world's largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Math’s biggest mystery appears solved — with some help from AI",
+      "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+      "published": "2026-12-18T11:30:00.000Z",
+      "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
+      "summary": null,
+      "source": "Science"
+    },
     {
       "title": "Perseverance Update: The Martian Graffiti Artist",
       "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
       "published": "2026-12-18T06:12:30.000Z",
       "snippet": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater interior […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "published": "2026-12-18T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Candidate GRB Lens […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "A Gold View of the Blue Planet",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-      "published": "2026-12-18T05:01:00.000Z",
-      "snippet": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "published": "2026-12-17T23:11:51.000Z",
-      "snippet": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "published": "2026-12-17T22:05:52.000Z",
-      "snippet": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Northern Coalsack Nebula",
-      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "published": "2026-12-17T17:13:58.000Z",
-      "snippet": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "published": "2026-12-17T16:52:46.000Z",
-      "snippet": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
-      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
-      "published": "2026-12-17T14:58:43.000Z",
-      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "Experiment: Which materials block a Wi-Fi signal?",
-      "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
-      "published": "2026-12-17T11:30:00.000Z",
-      "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "published": "2026-12-17T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Terra’s Parting Shot",
-      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "published": "2026-12-17T05:00:00.000Z",
-      "snippet": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "published": "2026-12-16T23:03:19.000Z",
-      "snippet": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
       "summary": null,
       "source": "Space"
     }
