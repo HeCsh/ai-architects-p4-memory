@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-22T10:23:35.830Z",
+  "updatedAt": "2026-12-22T19:24:18.983Z",
   "articles": [
+    {
+      "title": "Space Out in the Large Magellanic Cloud",
+      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "published": "2026-12-22T15:57:10.000Z",
+      "snippet": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
@@ -87,14 +95,6 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
       "published": "2026-12-21T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "published": "2026-12-20T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
       "summary": null,
       "source": "Space"
     }
