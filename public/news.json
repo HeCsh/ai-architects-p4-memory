@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-23T01:27:19.332Z",
+  "updatedAt": "2026-12-23T10:17:06.677Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "published": "2026-12-23T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
       "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
@@ -87,14 +95,6 @@
       "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
       "published": "2026-12-21T20:25:40.000Z",
       "snippet": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-      "published": "2026-12-21T19:56:24.000Z",
-      "snippet": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
       "summary": null,
       "source": "Space"
     }
