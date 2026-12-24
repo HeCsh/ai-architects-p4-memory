@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-23T19:04:42.720Z",
+  "updatedAt": "2026-12-24T01:31:26.769Z",
   "articles": [
+    {
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "published": "2026-12-23T22:42:08.000Z",
+      "snippet": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
       "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
@@ -87,14 +95,6 @@
       "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
       "published": "2026-12-21T22:06:50.000Z",
       "snippet": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA 'Moon Joy' Exhibit Shares Artemis II with Orlando Travelers",
-      "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "published": "2026-12-21T21:27:20.000Z",
-      "snippet": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
       "summary": null,
       "source": "Space"
     }
