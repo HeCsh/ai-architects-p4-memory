@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-25T01:24:12.606Z",
+  "updatedAt": "2026-12-25T10:42:45.821Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "published": "2026-12-25T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
       "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
@@ -87,14 +95,6 @@
       "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
       "published": "2026-12-22T15:57:10.000Z",
       "snippet": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "published": "2026-12-22T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
       "summary": null,
       "source": "Space"
     }
