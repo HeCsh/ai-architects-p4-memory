@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-26T01:15:42.102Z",
+  "updatedAt": "2026-12-26T10:11:28.641Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "published": "2026-12-26T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
@@ -87,14 +95,6 @@
       "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
       "published": "2026-12-22T20:29:55.000Z",
       "snippet": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Space Out in the Large Magellanic Cloud",
-      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "published": "2026-12-22T15:57:10.000Z",
-      "snippet": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
       "summary": null,
       "source": "Space"
     }
