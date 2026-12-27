@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-27T05:54:10.663Z",
+  "updatedAt": "2026-12-27T13:29:06.766Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "published": "2026-12-27T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
@@ -87,14 +95,6 @@
       "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
       "published": "2026-12-22T21:57:06.000Z",
       "snippet": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "published": "2026-12-22T20:29:55.000Z",
-      "snippet": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
       "summary": null,
       "source": "Space"
     }
