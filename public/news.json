@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-28T01:16:31.387Z",
+  "updatedAt": "2026-12-28T11:43:28.214Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "published": "2026-12-28T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Counting Down to 2027: Four",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "published": "2026-12-28T05:01:00.000Z",
+      "snippet": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
@@ -79,22 +95,6 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
       "published": "2026-12-23T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "published": "2026-12-22T22:28:49.000Z",
-      "snippet": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "published": "2026-12-22T21:57:06.000Z",
-      "snippet": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
       "summary": null,
       "source": "Space"
     }
