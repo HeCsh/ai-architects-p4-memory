@@ -1,7 +1,31 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-30T17:05:03.873Z",
+  "updatedAt": "2026-12-30T23:41:43.158Z",
   "articles": [
+    {
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "published": "2026-12-30T20:20:27.000Z",
+      "snippet": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr....",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "published": "2026-12-30T19:21:39.000Z",
+      "snippet": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "published": "2026-12-30T19:07:59.000Z",
+      "snippet": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Snowy Chicago",
       "link": "https://www.nasa.gov/image-article/snowy-chicago/",
@@ -71,30 +95,6 @@
       "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
       "published": "2026-12-28T15:25:51.000Z",
       "snippet": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "published": "2026-12-28T15:13:01.000Z",
-      "snippet": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "published": "2026-12-28T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Counting Down to 2027: Four",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "published": "2026-12-28T05:01:00.000Z",
-      "snippet": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
       "summary": null,
       "source": "Space"
     }
