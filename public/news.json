@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-29T23:44:29.358Z",
+  "updatedAt": "2026-12-30T06:41:40.690Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "published": "2026-12-30T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Counting Down to 2027: Two",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "published": "2026-12-30T05:00:00.000Z",
+      "snippet": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA Awards Program Analysis, Support Services Contract",
       "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
@@ -79,22 +95,6 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
       "published": "2026-12-27T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "published": "2026-12-26T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "published": "2026-12-25T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
       "summary": null,
       "source": "Space"
     }
