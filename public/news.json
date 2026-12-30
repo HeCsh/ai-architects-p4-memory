@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-30T06:41:40.690Z",
+  "updatedAt": "2026-12-30T17:05:03.873Z",
   "articles": [
+    {
+      "title": "Snowy Chicago",
+      "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "published": "2026-12-30T16:33:12.000Z",
+      "snippet": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
@@ -87,14 +95,6 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
       "published": "2026-12-28T05:01:00.000Z",
       "snippet": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "published": "2026-12-27T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
       "summary": null,
       "source": "Space"
     }
