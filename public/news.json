@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-31T17:16:48.162Z",
+  "updatedAt": "2026-12-31T23:40:32.078Z",
   "articles": [
+    {
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "published": "2026-12-31T17:00:05.000Z",
+      "snippet": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Artemis III SLS Short Stack Rolls Out",
       "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
@@ -87,14 +95,6 @@
       "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
       "published": "2026-12-29T15:23:02.000Z",
       "snippet": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA's (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "published": "2026-12-29T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
       "summary": null,
       "source": "Space"
     }
