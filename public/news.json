@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-30T23:41:43.158Z",
+  "updatedAt": "2026-12-31T06:37:43.594Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "published": "2026-12-31T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year […]",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Counting Down to 2027: One",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "published": "2026-12-31T05:00:00.000Z",
+      "snippet": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "2026 NASA Engineering & Safety Center Honor Awards",
       "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
@@ -79,22 +95,6 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
       "published": "2026-12-29T05:00:00.000Z",
       "snippet": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "published": "2026-12-28T20:58:44.000Z",
-      "snippet": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "published": "2026-12-28T15:25:51.000Z",
-      "snippet": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
       "summary": null,
       "source": "Space"
     }
