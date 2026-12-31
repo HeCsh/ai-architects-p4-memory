@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-31T06:37:43.594Z",
+  "updatedAt": "2026-12-31T17:16:48.162Z",
   "articles": [
+    {
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "published": "2026-12-31T15:38:20.000Z",
+      "snippet": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 31 – A Year of Launches",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
@@ -87,14 +95,6 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
       "published": "2026-12-29T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Counting Down to 2027: Three",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-      "published": "2026-12-29T05:00:00.000Z",
-      "snippet": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
       "summary": null,
       "source": "Space"
     }
