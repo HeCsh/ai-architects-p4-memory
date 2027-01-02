@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2027-01-01T23:47:25.681Z",
+  "updatedAt": "2027-01-02T06:36:25.376Z",
   "articles": [
+    {
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "published": "2027-01-02T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
       "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
@@ -87,14 +95,6 @@
       "link": "https://www.nasa.gov/image-article/snowy-chicago/",
       "published": "2026-12-30T16:33:12.000Z",
       "snippet": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-      "published": "2026-12-30T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
       "summary": null,
       "source": "Space"
     }
